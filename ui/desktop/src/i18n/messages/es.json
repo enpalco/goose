@@ -1395,13 +1395,13 @@
     "defaultMessage": "Valor"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "Buenas tardes"
+    "defaultMessage": "Buenas tardes, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "Buenas noches"
+    "defaultMessage": "Buenas noches, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Buenos días"
+    "defaultMessage": "Buenos días, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "Descargar"

@@ -1395,13 +1395,13 @@
     "defaultMessage": "Значение"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "Добрый день"
+    "defaultMessage": "Добрый день, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "Добрый вечер"
+    "defaultMessage": "Добрый вечер, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Доброе утро"
+    "defaultMessage": "Доброе утро, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "Скачать"

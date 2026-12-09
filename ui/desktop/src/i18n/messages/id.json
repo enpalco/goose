@@ -1395,13 +1395,13 @@
     "defaultMessage": "Nilai"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "Selamat siang"
+    "defaultMessage": "Selamat siang, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "Selamat malam"
+    "defaultMessage": "Selamat malam, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Selamat pagi"
+    "defaultMessage": "Selamat pagi, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "Unduh"

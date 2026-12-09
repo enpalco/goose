@@ -35,9 +35,9 @@ import { subscribeToAcpRecovery } from '../acp/acpConnection';
 import type { LiveVoiceController } from '../liveVoice/useLiveVoice';
 
 const i18n = defineMessages({
-  goodMorning: { id: 'hub.goodMorning', defaultMessage: 'Good morning' },
-  goodAfternoon: { id: 'hub.goodAfternoon', defaultMessage: 'Good afternoon' },
-  goodEvening: { id: 'hub.goodEvening', defaultMessage: 'Good evening' },
+  goodMorning: { id: 'hub.goodMorning', defaultMessage: 'Good morning, {name}' },
+  goodAfternoon: { id: 'hub.goodAfternoon', defaultMessage: 'Good afternoon, {name}' },
+  goodEvening: { id: 'hub.goodEvening', defaultMessage: 'Good evening, {name}' },
 });
 
 function useClock() {
@@ -116,9 +116,10 @@ export default function Hub({
   }, []);
 
   const greeting = useMemo(() => {
-    if (hour < 12) return intl.formatMessage(i18n.goodMorning);
-    if (hour < 18) return intl.formatMessage(i18n.goodAfternoon);
-    return intl.formatMessage(i18n.goodEvening);
+    const values = { name: 'albert' };
+    if (hour < 12) return intl.formatMessage(i18n.goodMorning, values);
+    if (hour < 18) return intl.formatMessage(i18n.goodAfternoon, values);
+    return intl.formatMessage(i18n.goodEvening, values);
   }, [intl, hour]);
 
   const draftForMenu = useMemo(

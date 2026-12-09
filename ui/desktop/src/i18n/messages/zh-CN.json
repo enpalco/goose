@@ -1395,13 +1395,13 @@
     "defaultMessage": "值"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "下午好"
+    "defaultMessage": "下午好, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "晚上好"
+    "defaultMessage": "晚上好, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "早上好"
+    "defaultMessage": "早上好, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "下载"

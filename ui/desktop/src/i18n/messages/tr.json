@@ -1395,13 +1395,13 @@
     "defaultMessage": "Değer"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "İyi günler"
+    "defaultMessage": "İyi günler, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "İyi akşamlar"
+    "defaultMessage": "İyi akşamlar, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Günaydın"
+    "defaultMessage": "Günaydın, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "İndir"

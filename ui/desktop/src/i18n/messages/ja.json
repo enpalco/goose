@@ -1395,13 +1395,13 @@
     "defaultMessage": "値"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "こんにちは"
+    "defaultMessage": "こんにちは, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "こんばんは"
+    "defaultMessage": "こんばんは, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "おはようございます"
+    "defaultMessage": "おはようございます, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "ダウンロード"

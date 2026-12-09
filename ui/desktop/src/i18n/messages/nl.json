@@ -1473,13 +1473,13 @@
     "defaultMessage": "Waarde"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "Goedemiddag"
+    "defaultMessage": "Goedemiddag, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "Goedenavond"
+    "defaultMessage": "Goedenavond, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Goedemorgen"
+    "defaultMessage": "Goedemorgen, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "Downloaden"
