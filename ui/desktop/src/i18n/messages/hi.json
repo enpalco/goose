@@ -1395,13 +1395,13 @@
     "defaultMessage": "मूल्य"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "शुभ दोपहर"
+    "defaultMessage": "शुभ दोपहर, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "शुभ संध्या"
+    "defaultMessage": "शुभ संध्या, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "सुप्रभात"
+    "defaultMessage": "सुप्रभात, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "डाउनलोड करें"

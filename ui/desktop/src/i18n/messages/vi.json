@@ -1395,13 +1395,13 @@
     "defaultMessage": "Giá trị"
   },
   "hub.goodAfternoon": {
-    "defaultMessage": "Chào buổi chiều"
+    "defaultMessage": "Chào buổi chiều, {name}"
   },
   "hub.goodEvening": {
-    "defaultMessage": "Chào buổi tối"
+    "defaultMessage": "Chào buổi tối, {name}"
   },
   "hub.goodMorning": {
-    "defaultMessage": "Chào buổi sáng"
+    "defaultMessage": "Chào buổi sáng, {name}"
   },
   "huggingFaceModelSearch.download": {
     "defaultMessage": "Tải xuống"
